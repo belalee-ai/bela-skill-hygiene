@@ -52,7 +52,8 @@ Please install bela-skill-hygiene from https://github.com/belalee-ai/bela-skill-
 
 ```bash
 git clone https://github.com/belalee-ai/bela-skill-hygiene.git
-cp -r bela-skill-hygiene/.claude ~/.claude
+mkdir -p ~/.claude/skills
+cp -r bela-skill-hygiene/skills/skill-hygiene ~/.claude/skills/
 ```
 
 ---
@@ -82,6 +83,7 @@ cp -r bela-skill-hygiene/.claude ~/.claude
 
 ## Changelog
 
+- **2026-12-14 (Agent Skills Standardization)**: Moved the skill from `.claude/skills/skill-hygiene/` to standard `skills/skill-hygiene/`, removed duplicate `README.zh-CN.md` and non-standard frontmatter keys, and verified with `quick_validate`, sandbox script execution, and CLI install.
 - **2026-12-14**: Switched to Chinese-default `README.md` with English `README.en.md`, fixed outdated `skill-hygiene` URLs and broken 404 `bela-skills` banner, added Mermaid workflow diagram and multi-agent install guide.
 - **2026-04-23**: Consolidated into [bela-tools](https://github.com/belalee-ai/bela-tools) while keeping this repository accessible.
 

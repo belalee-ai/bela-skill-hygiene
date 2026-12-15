@@ -52,7 +52,8 @@ npx skills add belalee-ai/bela-tools
 
 ```bash
 git clone https://github.com/belalee-ai/bela-skill-hygiene.git
-cp -r bela-skill-hygiene/.claude ~/.claude
+mkdir -p ~/.claude/skills
+cp -r bela-skill-hygiene/skills/skill-hygiene ~/.claude/skills/
 ```
 
 ---
@@ -83,6 +84,7 @@ cp -r bela-skill-hygiene/.claude ~/.claude
 
 ## 更新记录
 
+- **2026-12-14（Skill 格式规范化）**：按 Agent Skills 标准将 Skill 目录由 `.claude/skills/skill-hygiene/` 迁至标准 `skills/skill-hygiene/`，移除重复的 `README.zh-CN.md` 与非标准 frontmatter 字段，并通过格式校验、脚本实测与隔离安装回测。
 - **2026-12-14**：切换为默认中文 `README.md` 并新增 [README.en.md](./README.en.md)，修复旧仓名 `skill-hygiene` 链接与失效的 `bela-skills` 404 横幅，补充 Mermaid 流程图与多 Agent 安装命令。
 - **2026-04-23**：整合至 [bela-tools](https://github.com/belalee-ai/bela-tools) 工具箱，保留本独立仓库。
 

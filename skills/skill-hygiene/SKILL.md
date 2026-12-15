@@ -1,7 +1,8 @@
 ---
 name: skill-hygiene
 description: Use when installing new skills, auditing existing skills for overlap, or managing skill count to prevent prompt bloat and selection accuracy degradation
-argument-hint: "[audit | check <description> <name>]"
+metadata:
+  version: "1.0.0"
 ---
 
 # Skill Hygiene
